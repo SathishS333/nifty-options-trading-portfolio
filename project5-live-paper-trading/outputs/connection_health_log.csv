@@ -1,0 +1,13 @@
+trade_date,weekday,day_result,feed_drops,total_disconnected_sec,total_disconnected_text,longest_gap_sec,longest_gap_text,longest_gap_start_ist,script_restarts,script_down_sec,script_down_text,first_start_ist,price_updates_received,note
+2026-12-09,Wed,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:15:05,315692,Price feed had no drops while the script was running. Script started late at 09:15.
+2026-12-10,Thu,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:12:24,314990,Price feed had no drops while the script was running.
+2026-12-11,Fri,CLOSED (TIME_EXIT),1,81.0,1 min 21 s,81.0,1 min 21 s,11:51:19,0,0.0,0 s,09:39:57,232125,"1 price-feed drop(s), 1 min 21 s in total without prices; longest 1 min 21 s starting 11:51. Script started late at 09:39. 1 drop/restart event(s) happened while the trade was open; exits were re-checked on fresh prices afterwards."
+2026-12-14,Mon,CLOSED (TIME_EXIT),1,58.0,58 s,58.0,58 s,11:14:03,0,0.0,0 s,09:41:38,219246,"1 price-feed drop(s), 58 s in total without prices; longest 58 s starting 11:14. Script started late at 09:41. 1 drop/restart event(s) happened while the trade was open; exits were re-checked on fresh prices afterwards."
+2026-12-15,Tue,CLOSED (PROFIT_TARGET),0,0.0,0 s,0,none,,0,0.0,0 s,09:44:48,125175,Price feed had no drops while the script was running. Script started late at 09:44.
+2026-12-16,Wed,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:44:10,198326,Price feed had no drops while the script was running. Script started late at 09:44.
+2026-12-17,Thu,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:45:04,189984,Price feed had no drops while the script was running. Script started late at 09:45.
+2026-12-18,Fri,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:39:27,233884,Price feed had no drops while the script was running. Script started late at 09:39.
+2026-12-21,Mon,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:45:31,195015,Price feed had no drops while the script was running. Script started late at 09:45.
+2026-12-22,Tue,CLOSED (PROFIT_TARGET),0,0.0,0 s,0,none,,0,0.0,0 s,09:45:01,109711,Price feed had no drops while the script was running. Script started late at 09:45.
+2026-12-23,Wed,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:44:21,198234,Price feed had no drops while the script was running. Script started late at 09:44.
+2026-12-24,Thu,CLOSED (TIME_EXIT),0,0.0,0 s,0,none,,0,0.0,0 s,09:44:05,199940,Price feed had no drops while the script was running. Script started late at 09:44.
